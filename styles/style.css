@@ -36,6 +36,10 @@
   justify-self: end;
 }
 
+.header__logo {
+  display: block;
+}
+
 .cover {
   padding: 165px 50px 50px 50px;
   background-image: url(../images/cover.jpg);
